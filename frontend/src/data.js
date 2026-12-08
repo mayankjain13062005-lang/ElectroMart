@@ -90,7 +90,7 @@ export const fallbackProducts = [
   }
 ];
 
-export const API_BASE = "https://electromart-1-2qwi.onrender.com/api";
+export const API_BASE = "https://electromart-backend-wplo.onrender.com/api";
 
 export const money = (amount) =>
   "₹" + Number(amount).toLocaleString("en-IN");
